@@ -4,7 +4,6 @@ i like concept design and brain computer interfaces
 
 <3
 
----
 ### recent projects
 - [amarula](https://amarula.app) - modern DAW for producers // closed alpha
 - [muta](https://github.com/rowoldtw/muta) - floating page preview plugin for Obsidian
